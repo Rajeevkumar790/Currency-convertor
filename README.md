@@ -1,2 +1,2 @@
 # Currency convertor Using JS
-US Doller , INR ,EURO
+US Doller , INDIAN RUPEE , EURO 
